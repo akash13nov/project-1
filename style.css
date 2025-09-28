@@ -1,0 +1,104 @@
+@font-face {
+  font-family: custom;
+  src: url(./HelloKetta-d99oX.ttf);
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+.main {
+  background-color: rgb(236, 236, 236);
+}
+.header {
+  color: #ffffff;
+  text-align: center;
+  padding: 80px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: rgb(21, 62, 83);
+}
+.header h1 {
+  font-size: 40px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.header p {
+  text-transform: capitalize;
+  font-style: italic;
+}
+.section {
+  max-width: 80%;
+  margin: 0 auto;
+}
+.about {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 80px;
+  margin: 30px 0;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.about h2 {
+  font-size: 30px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.about p {
+  color: #000;
+  font-size: 20px;
+  font-weight: 400;
+}
+.education {
+  background-color: rgb(215, 238, 253);
+  text-align: center;
+  padding: 60px 0 40px;
+  margin: 30px 0;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.education h2 {
+  font-size: 30px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.education ul {
+  list-style-type: none;
+}
+.education ul li {
+  background-color: #fff;
+  padding: 12px;
+  border-radius: 6px;
+  max-width: 60%;
+  margin: 0 auto 10px;
+}
+.skills {
+  background-color: rgb(239, 233, 175);
+  text-align: center;
+  padding: 60px 0 40px;
+  margin: 30px 0;
+  border-radius: 6px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.skills h2 {
+  font-size: 30px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.skills ul {
+  list-style-type: none;
+}
+.skills ul li {
+  background-color: #fff;
+  padding: 12px;
+  font-weight: bold;
+  border-radius: 6px;
+  max-width: 60%;
+  margin: 0 auto 10px;
+}
